@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|c:\\users\\milon\\desktop\\new folder\\masterdetails_withsinglepageapp.core_ef\\work_01_masterdetails_withsinglepageapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|solutionrelative:work_01_masterdetails_withsinglepageapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|c:\\users\\milon\\desktop\\new folder\\masterdetails_withsinglepageapp.core_ef\\work_01_masterdetails_withsinglepageapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|solutionrelative:work_01_masterdetails_withsinglepageapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|c:\\users\\milon\\desktop\\new folder\\masterdetails_withsinglepageapp.core_ef\\work_01_masterdetails_withsinglepageapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|solutionrelative:work_01_masterdetails_withsinglepageapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|c:\\users\\milon\\desktop\\new folder\\masterdetails_withsinglepageapp.core_ef\\work_01_masterdetails_withsinglepageapp\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|solutionrelative:work_01_masterdetails_withsinglepageapp\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|c:\\users\\milon\\desktop\\new folder\\masterdetails_withsinglepageapp.core_ef\\work_01_masterdetails_withsinglepageapp\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|solutionrelative:work_01_masterdetails_withsinglepageapp\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|c:\\users\\milon\\desktop\\new folder\\masterdetails_withsinglepageapp.core_ef\\work_01_masterdetails_withsinglepageapp\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|solutionrelative:work_01_masterdetails_withsinglepageapp\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|c:\\users\\milon\\desktop\\new folder\\masterdetails_withsinglepageapp.core_ef\\work_01_masterdetails_withsinglepageapp\\models\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|solutionrelative:work_01_masterdetails_withsinglepageapp\\models\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|c:\\users\\milon\\desktop\\new folder\\masterdetails_withsinglepageapp.core_ef\\work_01_masterdetails_withsinglepageapp\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|solutionrelative:work_01_masterdetails_withsinglepageapp\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|c:\\users\\milon\\desktop\\new folder\\masterdetails_withsinglepageapp.core_ef\\work_01_masterdetails_withsinglepageapp\\work_01_masterdetails_withsinglepageapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{55C5D3FC-2AC0-4E94-8F97-3A894D154BBD}|work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj|solutionrelative:work_01_masterdetails_withsinglepageapp\\work_01_masterdetails_withsinglepageapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "work_01_MasterDetails_withSinglePageApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "work_01_MasterDetails_withSinglePageApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T18:18:37.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "work_01_MasterDetails_withSinglePageApp\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "work_01_MasterDetails_withSinglePageApp\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T18:04:23.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Models\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "work_01_MasterDetails_withSinglePageApp\\Models\\DeliveryAddress.cs",
+              "ToolTip": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Models\\DeliveryAddress.cs",
+              "RelativeToolTip": "work_01_MasterDetails_withSinglePageApp\\Models\\DeliveryAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T18:03:36.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "work_01_MasterDetails_withSinglePageApp\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Models\\Customer.cs",
+              "RelativeToolTip": "work_01_MasterDetails_withSinglePageApp\\Models\\Customer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T18:02:23.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\appsettings.json",
+              "RelativeDocumentMoniker": "work_01_MasterDetails_withSinglePageApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\appsettings.json",
+              "RelativeToolTip": "work_01_MasterDetails_withSinglePageApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-20T10:15:05.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Program.cs",
+              "RelativeDocumentMoniker": "work_01_MasterDetails_withSinglePageApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Program.cs",
+              "RelativeToolTip": "work_01_MasterDetails_withSinglePageApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T10:12:50.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "work_01_MasterDetails_withSinglePageApp\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "work_01_MasterDetails_withSinglePageApp\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwIoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T09:57:30.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Views\\Customers\\Index.cshtml",
+              "RelativeDocumentMoniker": "work_01_MasterDetails_withSinglePageApp\\Views\\Customers\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\Views\\Customers\\Index.cshtml",
+              "RelativeToolTip": "work_01_MasterDetails_withSinglePageApp\\Views\\Customers\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-20T11:17:07.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "work_01_MasterDetails_withSinglePageApp.csproj",
+              "DocumentMoniker": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj",
+              "RelativeDocumentMoniker": "work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj",
+              "ToolTip": "C:\\Users\\Milon\\Desktop\\New folder\\MasterDetails_withSinglePageApp.CORE_EF\\work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj",
+              "RelativeToolTip": "work_01_MasterDetails_withSinglePageApp\\work_01_MasterDetails_withSinglePageApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-23T18:01:24.068Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
